@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<title>Bozza sito Kaizen Athletics</title>
+<meta name="claude:search" content="Bozza di proposta per il nuovo sito di una palestra di personal training a Faenza, preparata da studiositiweb. Due pagine: Home con percorsi, palestra e staff, e Orari e contatti. Grafica giallo lime e nero con grandi foto della palestra.">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..900&display=swap">
+<style>
+:root{color-scheme:light;--ink:#16181a;--lime:#dfe233;--bg:#eceeed;--soft:#43484c;--x:clamp(20px,5vw,72px);--y:clamp(60px,8vw,112px)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Archivo,Arial,sans-serif;overflow-x:clip}
+h1,h2,h3,p,dl,dd{margin:0}
+h1,h2{font-weight:800;font-stretch:122%;letter-spacing:-.027em;line-height:1.03;text-wrap:balance}
+h1{font-size:clamp(44px,6.1vw,92px)}h2{font-size:clamp(33px,4.1vw,60px)}
+h3{font-size:27px;font-weight:800;font-stretch:114%;line-height:1.15}
+img{display:block;width:100%;object-fit:cover;border-radius:4px}
+a{color:inherit}
+:focus-visible{outline:3px solid #2b5cff;outline-offset:3px}
+section{padding:var(--y) var(--x)}
+.soft{color:var(--soft)}
+.btn{display:inline-block;background:var(--ink);color:#fff;border:2px solid var(--ink);padding:14px 24px;border-radius:4px;font-weight:700;text-decoration:none}
+.btn:hover{background:#33383c}.btn.line{background:none;color:var(--ink)}.btn.line:hover{background:#16181a1a}
+.row{display:flex;flex-wrap:wrap;gap:12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:44px 28px}
+.grid>*{display:flex;flex-direction:column;gap:12px}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.note{background:var(--ink);color:#fff;padding:9px var(--x);font-size:14px;line-height:1.4}
+header{position:sticky;top:0;z-index:5;background:#fff;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:4px 28px;padding:12px var(--x)}
+header img{width:172px;height:auto;border-radius:0}
+nav{display:flex;flex-wrap:wrap;gap:0 26px;font-weight:600;font-size:16px}
+nav a{padding:10px 0;text-decoration:none;border-bottom:3px solid transparent}
+nav a:hover,nav a[aria-current]{border-color:var(--ink)}
+@media(max-width:600px){header{position:static}nav{gap:0 20px}}
+</style>
+<p class="note"><strong>Bozza di proposta</strong> di studiositiweb. Non è il sito ufficiale di Kaizen Athletics.</p>
+<header>
+<a href="#home" aria-label="Kaizen Athletics, vai alla Home"><img src="img/logo.png" alt="" width="1024" height="276"></a>
+<nav aria-label="Menu principale">
+<a href="#home" data-p="home">Home</a>
+<a href="#percorsi">Percorsi</a>
+<a href="#staff">Staff</a>
+<a href="#contatti" data-p="contatti">Orari e contatti</a>
+</nav>
+</header>
+
+<main id="p-home">
+<style>
+.hero{padding:0;display:grid;grid-template-columns:1fr 1fr;background:var(--lime)}
+.hero>div{padding:clamp(40px,6vw,96px) var(--x);display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:26px}
+.hero p{font-size:clamp(18px,1.5vw,21px);max-width:30em}
+.hero img{height:clamp(400px,50vw,740px);min-height:100%;border-radius:0;object-position:50% 30%}
+@media(max-width:760px){.hero{grid-template-columns:1fr}}
+</style>
+<section class="hero">
+<div>
+<h1>Un po’ meglio, ogni giorno.</h1>
+<p>Personal training a Faenza. Che tu voglia raggiungere un singolo risultato o costruire un percorso nel tempo, qui trovi un coach che ti segue.</p>
+<div class="row"><a class="btn" href="#contatti">Inizia ora</a><a class="btn line" href="#percorsi">Scegli il percorso</a></div>
+</div>
+<img src="img/performance.jpg" alt="Una ragazza salta davanti al rack rosso durante un allenamento">
+</section>
+
+<style>
+#percorsi h2,#staff h2{margin-bottom:clamp(30px,4vw,54px)}
+#percorsi img{aspect-ratio:5/6}
+#percorsi b{font-size:18px;line-height:1.4}
+</style>
+<section id="percorsi">
+<h2>Da dove vuoi partire?</h2>
+<div class="grid">
+<article><img src="img/fitness.jpg" alt="Una cliente solleva due manubri seguita dal coach"><h3>Fitness</h3><b>Vuoi metterti in forma e stare meglio.</b><p class="soft">Un percorso per chi vuole usare l’attività fisica per sentirsi bene e muoversi meglio, tutti i giorni.</p></article>
+<article><img src="img/DSC00128.jpg" alt="Rack rosso e cavi nella sala pesi" style="object-position:88% 50%"><h3>Performance</h3><b>Vuoi rendere di più nel tuo sport.</b><p class="soft">Sviluppi passo passo le tue capacità atletiche, per la gara o per la partita con gli amici.</p></article>
+<article><img src="img/rehab.jpg" alt="Il coach corregge la posizione di una cliente durante un affondo"><h3>Rehab</h3><b>Vuoi tornare a muoverti senza paura.</b><p class="soft">Si riparte con gradualità, per tornare alle attività di ogni giorno o allo sport che ami.</p></article>
+</div>
+</section>
+
+<style>
+.kai{background:var(--ink);color:#fff;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:30px 72px}
+.kai div{display:grid;gap:18px;font-size:19px;color:#e3e6e5;align-content:start}
+</style>
+<section class="kai">
+<h2>Kaizen vuol dire miglioramento continuo.</h2>
+<div><p>Per noi la palestra è il luogo dove coach e cliente si confrontano in ogni momento, per capire e migliorare insieme il programma.</p><p>Partiamo da quello che ti piace e scegliamo il modo più efficace per arrivare al tuo obiettivo.</p></div>
+</section>
+
+<style>
+#palestra{display:grid;gap:28px}
+#palestra>img{aspect-ratio:2/1;min-height:250px}
+#palestra .grid img{aspect-ratio:3/2}
+</style>
+<section id="palestra">
+<h2>Tanta ghisa, e un divano.</h2>
+<img src="img/DSC00102.jpg" alt="Sala pesi con manubri, panche e la scala in legno che porta al soppalco">
+<div class="grid">
+<div><img src="img/DSC00064.jpg" alt="Dischi colorati, palle mediche e rack rosso" loading="lazy"><h3>Sala pesi</h3><p class="soft">Uno spazio ampio e ordinato, con zona riscaldamento e attrezzatura di qualità.</p></div>
+<div><img src="img/DSC00164.jpg" alt="Divano sul soppalco sotto il tetto in legno" loading="lazy"><h3>Sala relax</h3><p class="soft">Per trovare la testa giusta prima di iniziare e sbollire dopo, con un ottimo caffè.</p></div>
+</div>
+</section>
+
+<style>#staff{background:#fff}#staff img{aspect-ratio:1}</style>
+<section id="staff">
+<h2>Chi ti allena</h2>
+<div class="grid">
+<article><img src="img/staffA.jpg" alt="Stanislao" loading="lazy"><h3>Stanislao</h3><b>Fitness, preparazione atletica e rehab</b><p class="soft">Ordine e metodo in ogni percorso, con un sorriso che accompagna ogni allenamento.</p></article>
+<article><img src="img/staffC.jpg" alt="Due coach a braccia conserte in palestra" loading="lazy"><h3>Enrico</h3><b>Fitness e preparazione atletica</b><p class="soft">Disponibilità e dialogo, per capire come vivi l’allenamento e venire incontro alle tue esigenze.</p></article>
+<article><img src="img/staffB.jpg" alt="Angelo con la maglietta Kaizen Athletics" loading="lazy"><h3>Angelo</h3><b>Fitness e preparazione atletica</b><p class="soft">La mascotte della squadra, che non resta a guardare: si butta nel gioco con tutto l’entusiasmo che ha.</p></article>
+</div>
+</section>
+
+<style>.cta{background:var(--lime);display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:28px}</style>
+<section class="cta"><h2>Vieni a trovarci.</h2><a class="btn" href="#contatti">Orari e contatti</a></section>
+</main>
+
+<main id="p-contatti" hidden>
+<style>
+.top{background:var(--lime);display:grid;gap:24px}
+.top p{font-size:clamp(18px,1.6vw,22px);max-width:34em}
+.info{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:52px 72px;background:#fff}
+.info h2{font-size:clamp(28px,2.8vw,38px);margin-bottom:22px}
+.info dl div{display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 24px;padding:16px 0;border-top:1px solid #b9bebc}
+.info dl div:last-child{border-bottom:1px solid #b9bebc}
+.info dt{font-weight:700}.info dd{overflow-wrap:anywhere}.info dd.soft{font-style:italic}
+.wide{padding:0}.wide img{height:clamp(280px,44vw,620px);border-radius:0}
+</style>
+<section class="top">
+<h1>Orari e contatti</h1>
+<p>Siamo a Faenza, in Via Ravegnana 57. Chiamaci o scrivici: ci racconti il tuo obiettivo e partiamo da lì.</p>
+<div class="row"><a class="btn" href="tel:+393487802411">Chiama 348 780 2411</a><a class="btn line" href="https://www.google.com/maps/search/?api=1&amp;query=Via+Ravegnana+57+Faenza">Apri la mappa</a></div>
+</section>
+<section class="info">
+<div><h2>Dove e come</h2>
+<dl>
+<div><dt>Indirizzo</dt><dd>Via Ravegnana 57, Faenza (RA)</dd></div>
+<div><dt>Telefono</dt><dd><a href="tel:+393487802411">348 780 2411</a></dd></div>
+<div><dt>Mail</dt><dd><a href="mailto:kaizenathletics57@gmail.com">kaizenathletics57@gmail.com</a></dd></div>
+</dl></div>
+<div><h2>Orari e prezzi</h2>
+<dl>
+<div><dt>Lunedì – venerdì</dt><dd class="soft">da completare con voi</dd></div>
+<div><dt>Sabato</dt><dd class="soft">da completare con voi</dd></div>
+<div><dt>Prezzi</dt><dd class="soft">da completare con voi</dd></div>
+<div><dt>Come iscriversi</dt><dd class="soft">da completare con voi</dd></div>
+</dl></div>
+</section>
+<section class="wide"><img src="img/palestra.jpg" alt="La sala pesi con la luce che entra dalle finestre"></section>
+</main>
+
+<style>
+footer{background:var(--ink);color:#e3e6e5;padding:28px var(--x);display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 32px;font-size:16px}
+footer a{display:inline-block;color:#fff;padding:10px 0;margin-right:26px}footer p{padding:10px 0}
+</style>
+<footer>
+<div><a href="https://www.instagram.com/kaizenathleticsfaenza/">Instagram</a><a href="https://www.youtube.com/@szperformance">YouTube</a><a href="https://www.facebook.com/profile.php?id=100083614891970">Facebook</a></div>
+<p>Esempio di sito preparato da studiositiweb.<br>© 2026 studiositiweb, tutti i diritti riservati.<br>Foto e logo sono di Kaizen Athletics.</p>
+</footer>
+<script>
+{
+const home=document.getElementById('p-home'),cont=document.getElementById('p-contatti');
+const show=()=>{
+  const h=location.hash.slice(1),c=h==='contatti';
+  home.hidden=c;cont.hidden=!c;
+  document.querySelectorAll('nav [data-p]').forEach(a=>{
+    if(a.dataset.p===(c?'contatti':'home'))a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');
+  });
+  const t=!c&&h&&h!=='home'&&document.getElementById(h);
+  if(t)t.scrollIntoView();else window.scrollTo({top:0,behavior:'instant'});
+};
+addEventListener('hashchange',show);
+// un secondo clic sulla stessa voce riporta comunque nel punto giusto
+document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(a&&a.getAttribute('href')===location.hash){e.preventDefault();show();}});
+show();
+}
+</script>
+</body>
+</html>
